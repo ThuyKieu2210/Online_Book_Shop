@@ -1,0 +1,1145 @@
+<DOCTYPE html>
+<html>
+    <head>
+
+        <meta charset="UTF8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <title>Nhà sách online</title>
+
+        
+    </head>
+    <body>
+        <header>
+            <img style="width: 100%; height: auto;" src="image/anh1.png" alt="">
+        </header>
+        <nav>
+            <div class="container">
+                <ul>
+                    <li class="paytone-one-regular">Trithuc.com</li>
+                    <li><input type="text" placeholder="Bạn muốn tìm gì"><i class="fa-solid fa-magnifying-glass"></i></li>
+                    <li id="address-form"><a href="#">Địa Chỉ<i class="fas fa-sort-down"></i> </a></li>  
+                    <li><a href="Notification.html"><button><i class="fas fa-bell"></i>Thông báo</button></a></li>
+                    <li><a href="cart.html"><button><i class="fa-solid fa-cart-shopping"></i>Giỏ hàng</button></a></li>
+                    <li id="login-form"><a href=""><button><i class="fa-solid fa-user"></i>Tài khoản</button></a></li>
+                    <div class="address-form">
+                        <div class="address-form-content">
+                            <h2>Chọn địa chỉ nhận hàng <span id="address-close">X Đóng</span></h2>
+                            <form action="">
+                                <p>Chọn đầy đủ địa chỉ nhận hàng để biết chính xác thời gian giao</p>
+                                <select name="" >
+                                    <option value="#">--Chọn địa điểm</option>
+                                    <option value="#">Đà Nẵng</option>
+                                </select>
+
+                                <select name="" >
+                                    <option value="#">--Chọn quận\huyện</option>
+                                    <option value="#">Đà Nẵng</option>
+                                </select>
+
+                                <select name="" >
+                                    <option value="#">--Chọn Phường\Xã</option>
+                                    <option value="#">Đà Nẵng</option>
+                                </select>
+
+                                <input type="text" placeholder="Số nhà, Tên đường">
+                                <button>Xác nhận</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="login-form">
+                        <div class="login-form-content">
+                            <h2><span id="login-close">X Đóng</span></h2>
+                            <div class="login-form-DN-Dk">
+                                <div class="login-form-content-DN dangnhap">
+                                    <p>Đăng Nhập</p>
+                                </div>
+                                <div class="login-form-content-DK dangky">
+                                    <p>Đăng kí</p>
+                                </div>
+                            </div>
+                            <!-- <div class="login-form-view">. -->
+                                <div class="login-form-view-DN">
+                                    <div class="login-form-view-SDT">
+                                        <p>Số điện thoại/ Email</p>
+                                        <input type="text" placeholder="Nhập số điện thoại hoặc email">
+                                    </div>
+                                    <div class="login-form-view-MK">
+                                        <p>Mật khẩu</p>
+                                        <input type="password" placeholder="Nhập mật khẩu">
+                                    </div>
+                                    
+                                    <div class="login-form-view-DN-mK">
+                                        <p> <font style="color: #2489F4;">Quên mật khẩu?</font></p>
+                                    </div>
+                                    <button>Đăng nhập</button>
+                                </div>
+                                <div class="login-form-view-DK">
+                                    <div class="login-form-view-SDT">
+                                        <p>Số điện thoại/ Email</p>
+                                        <input type="text" placeholder="Nhập số điện thoại hoặc email">
+                                    </div>
+                                    <div class="login-form-view-MXN">
+                                        <p>Mã xác nhận OTP</p>
+                                        <input type="text" placeholder="Tối đa 6 kí tự">
+                                    </div>
+                                    <div class="login-form-view-matkhau">
+                                        <p>Nhập mật khẩu</p>
+                                        <input type="password" placeholder="Nhập mật khẩu mới">
+                                    </div>
+                                    <div class="login-form-view-nhaplai">
+                                        <p>Nhập lại mật khẩu</p>
+                                        <input type="password" placeholder="Nhập mật khẩu mới">
+                                    </div>
+                        
+                                    <button>Đăng kí</button>
+                                    <div class="login-form-view-DK-content">
+                                        <p>Bằng việc đăng ký, bạn đã đồng ý với TriThuc.com về
+                                            <font style="color: #2489F4;">Điều khoản dịch vụ</font> &  
+                                            <font style="color: #2489F4;">Chính sách bảo mật</font>
+                                            </p>
+                                    </div>
+                                </div>
+                            <!-- </div>. -->
+                        </div>
+
+                        
+                    </div> 
+                    
+
+                </ul>
+            </div>
+        </nav>
+       <!-- -------------------------Slider----------------------- -->
+       <section class="slider">
+            <div class="container">
+                <div class="slider-content">
+                    <div class="menu-bar-left"> 
+                        <ul>
+                            <li><a href=""><i class="fas fa-list"></i>Danh mục sản phẩm<i class="fas fa-sort-down"></i> </a>
+                                <div class="submenu">
+                                    <ul>
+                                        <li><a href="#xh">Sách bán chạy</a></li>
+                                        <li><a href="#kt">Sách kinh tế</a></li>
+                                        <li><a href="#vh">Sách văn học </a></li>
+                                        <li><a href="#pt">Sách phát triển bản thân</a></li>
+                                        <li><a href="">Sách thiếu nhi</a></li>
+                                        <li><a href="">Sách kỹ năng sống</a></li>
+                                        <li><a href="">Sách kinh tế</a></li>
+                                        <li><a href="">Sách tin học ngoại ngữ</a></li>
+                                    </ul>
+                                </div>
+                            </li> 
+                        </ul>
+                    </div>
+
+                    <div class="slider-content-right">
+                        <div class="slider-content-right-top-container">
+                            <div class="slider-content-right-top">
+                                <a href=""><img src="image/gioithieu1.jpg" alt=""></a>
+                                <a href=""><img src="image/gioithieu2.jpg" alt=""></a>
+                                <a href=""><img src="image/gioithieu3.jpg" alt=""></a>
+                                <a href=""><img src="image/gioithieu4.jpg" alt=""></a>
+                               
+                            </div>
+                            <div class="slider-content-right-top-btn">
+                                <i class="fas fa-angle-left"></i>
+                                <i class="fas fa-angle-right"></i>
+                            </div>
+                        </div>
+                       
+                        <div class="slider-content-right-bottom">
+                            <li class="active">Đón đọc</li>
+                            <li>Sách hay trong tuần</li>
+                            <li>Sách thiếu nhi</li>
+                            <li>Quà tặng</li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+       </section>
+       <section>
+        <!-- -----------------------------slider-product----------------------- -->
+        <section>
+            <section class="slider-product-one">
+                <div class="container">
+                    <div class="slider-product-one-content">
+                        <div class="slider-product-one-content-title">
+                            <h2>Săn sale online mỗi ngày</h2>
+                        </div>
+                        <div class="slider-product-one-content-container">
+                            <div class="slider-product-one-content-items-content">
+                                <div class="slider-product-one-content-items">
+
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban1.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Hoàng Tử Bé (Song Ngữ Việt-Anh)</li>
+                                            <div class="giamgia">
+                                                <li>53.200 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>79.000</del> <sup>đ</sup></li>
+                                        </div>
+                                            <div class="daban">
+                                                <li><p>Đã bán</p></li>
+                                            </div>
+                                        
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban2.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Tư Duy Nhanh Và Chậm (Tái Bản 2021)</li>
+                                            <div class="giamgia">
+                                                <li>174.850 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>269.000</del> <sup>đ</sup></li>
+                                            
+                                        </div>
+                                        
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban3.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Dám Nghĩ Lại</li>
+                                            <div class="giamgia">
+                                                <li>127.680 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>168.000</del> <sup>đ</sup></li>
+                                        </div> 
+
+                                        <div class="daban">
+                                                <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban4.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>OSHO - Yêu - Being In Love</li>
+                                            <div class="giamgia">
+                                                <li>127.680 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>168.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban5.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Hiểu Về Trái Tim (Tái Bản 2023)</li>
+                                            <div class="giamgia">
+                                                <li>135.200 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>158.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                </div>
+                                
+                                <div class="slider-product-one-content-items">
+    
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban6.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Montessori - Phương Pháp Giáo Dục Toàn Diện Cho Trẻ 0-6 Tuổi</li>
+                                            <div class="giamgia">
+                                                <li>86.870<sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>119.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban7.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Khéo Ăn Nói Sẽ Có Được Thiên Hạ (Tái Bản 2022)"</li>
+                                            <div class="giamgia">
+                                                <li>72.800 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>130.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban8.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Flow - Dòng Chảy</li>
+                                            <div class="giamgia">
+                                                <li>127.200 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>228.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                    `   </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban9.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Làm Chủ Business Analytics</li>
+                                            <div class="giamgia">
+                                                <li>150.680 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>269.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban10.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Tài Chính Cá Nhân Dành Cho Người Việt Nam</li>
+                                            <div class="giamgia">
+                                                <li>112.000 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>200.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                </div>
+
+                                <div class="slider-product-one-content-items">
+    
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban11.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Bye Gầy - Bí Thuật Từ Kiện Tướng Thể Hình</li>
+                                            <div class="giamgia">
+                                                <li>209.200 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>299.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban12.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Cuối Con Đường Sẽ Gặp Một Người Thương</li>
+                                            <div class="giamgia">
+                                                <li>78.840 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>108.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban13.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Minh Triết Trong Ăn Uống Của Phương Đông</li>
+                                            <div class="giamgia">
+                                                <li>94.080 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>168.000</del> <sup>đ</sup></li>
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban14.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Bí Mật Phụ Nữ Khí Chất - Tự Tin Và Khí Chất</li>
+                                            <div class="giamgia">
+                                                <li>241.200 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            
+                                            <li><del>268.000</del> <sup>đ</sup></li>
+                                            <!-- <li><p>Đã bán</p></li> -->
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                    <div class="slider-product-one-content-item">
+                                        <img src="image/ban15.jpg" alt="">
+                                        <div class="slider-product-one-content-item-text">
+                                            <li>Đứa Trẻ Hiểu Chuyện Thường Không Có Kẹo Ăn</li>
+                                            <div class="giamgia">
+                                                <li>82.880 <sup>đ</sup></li>
+                                                <li><p>-5%</p></li>
+                                            </div>
+                                            <li><del>148.000</del> <sup>đ</sup></li>
+                                            <!-- <li><p>Đã bán</p></li> -->
+                                        </div>
+                                        <div class="daban">
+                                            <li><p>Đã bán</p></li>
+                                        </div>
+                                    </div>
+        
+                                </div>
+                            </div>
+
+                           
+
+                            <div class="slider-product-one-content-btn">
+                                <i class="fas fa-angle-left fa-angle-left-two"></i>
+                                <i class="fas fa-angle-right fa-angle-right-two"></i>
+                            </div>
+                        </div>
+                        
+
+                    </div>
+                </div>
+            </section>
+            
+        </section>
+        <!-- ------------------------------Product Gellery-------------------------------- -->
+        <section class="product-gallery-one">
+            <div class="container">
+                <div class="product-gallery-one-content">
+                    <div class="product-gallery-one-content-title">
+                        <h2 id="xh">Xu hướng mua sắm</h2>
+                        <ul>
+                            <li><a href="">Xu hướng theo ngày</a></li>
+                            <li><a href="">Sách HOT Giảm giá</a></li>
+                            <li><a href="">Besteller Ngoại Văn</a></li>
+                        </ul>
+                    </div>
+                    <div class="product-gallery-one-content-product">
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong1.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Combo Sách Ghi Chép Pháp Y (Bộ 3 Cuốn)</li>
+                                <div class="giamgia">
+                                    <li>280.868 <sup>đ</sup></li>
+                                    <li><p>-30%</p></li>
+                                </div>
+                                <li><del>405.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong2.jpg" alt="">
+                            
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Luật Tâm Thức - Vũ Trụ Nhất Nguyên Luận </li>
+                                <div class="giamgia">
+                                    <li>230.400 <sup>đ</sup></li>
+                                    <li><p>-20%</p></li>
+                                </div>
+                                <li><del>288.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong3.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Khi Bạn Đang Mơ Thì Người Khác Đang Nỗ Lực</li>
+                                <div class="giamgia">
+                                    <li>81.600<sup>đ</sup></li>
+                                    <li><p>-40%</p></li>
+                                </div>
+                                <li><del>136.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong4.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Liễu Phàm Tứ Huấn (Tái Bản 2022)
+                                </li>
+                                <div class="giamgia">
+                                    <li>44.840 <sup>đ</sup></li>
+                                    <li><p>-24%</p></li>
+                                </div>
+                                <li><del>59.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong5.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Thương</li>
+                                <div class="giamgia">
+                                    <li>57.000 <sup>đ</sup></li>
+                                    <li><p>-24%</p></li>
+                                </div>
+                                <li><del>75.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong6.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Hoàng Tử Bé (Song Ngữ Việt-Anh)</li>
+                                <div class="giamgia">
+                                    <li>55.300 <sup>đ</sup></li>
+                                    <li><p>-30%</p></li>
+                                </div>
+                                <li><del>79.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong7.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Hoàng Tử Bé (Song Ngữ Việt-Anh)                                </li>
+                                <div class="giamgia">
+                                    <li>130.670 <sup>đ</sup></li>
+                                    <li><p>-27%</p></li>
+                                </div>
+                                <li><del>179.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong8.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Cuối Con Đường Sẽ Gặp Một Người Thương                                </li>
+                                <div class="giamgia">
+                                    <li>78.840 <sup>đ</sup></li>
+                                    <li><p>-27%</p></li>
+                                </div>
+                                <li><del>.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong9.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Combo Sách Tam Thể - Tập 1 + 2 + 3 (Bộ 3 Cuốn)</li>
+                                <div class="giamgia">
+                                    <li>492.765 <sup>đ</sup></li>
+                                    <li><p>-25%</p></li>
+                                </div>
+                                <li><del>665.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        <div class="product-gallery-one-content-product-item">
+                            <img src="image/xuhuong10.jpg" alt="">
+                            <div class="product-gallery-one-content-product-item-text">
+                                <li>Muôn Kiếp Nhân Sinh-Tập 2 (Khổ Nhỏ)</li>
+                                <div class="giamgia">
+                                    <li>108.040<sup>đ</sup></li>
+                                    <li><p>-27%</p></li>
+                                </div>
+                                <li><del>148.000</del> <sup>đ</sup></li>
+                            </div>
+                            <div class="daban">
+                                <li><p>Đã bán</p></li>
+                            </div>
+                        </div>
+
+                        
+                        
+
+                    </div>
+                </div>
+<!-- ---------------------------------Slider sachkinhte----------------------------------------------------- -->
+                <div class="product-gallery-one-content">
+                    <div class="product-gallery-one-content-title-kt">
+                        <h2 id="kt">Sách kinh tế</h2>
+                    </div>
+                    <div class="slider-content-right-top-btn-kt">
+                        <i class="fas fa-angle-left fa-angle-left-kt"></i>
+                        <i class="fas fa-angle-right fa-angle-right-kt"></i>
+                    </div>
+
+
+                    <section>
+                        <section class="slider-product-one">
+                            <div class="container">
+                                <div class="slider-product-one-content-kt">
+                                    <div class="slider-product-one-content-container-kt">
+                                        <div class="slider-product-one-content-items-content-kt">
+                                            <div class="slider-product-one-content-items-kt">
+                                                <div class="product-gallery-one-content-product">
+        
+                                
+                                                    <div class="slider-product-one-content-item-kt">
+                                                        <img src="image/kt1.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Kế Toán Vỉa Hè</li>
+                                                            <div class="giamgia">
+                                                                <li>169.000 <sup>đ</sup></li>
+                                                                <li><p>-15%</p></li>
+                                                            </div>
+                                                            <li><del>199.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-kt">
+                                                        <img src="image/kt2.jpg" alt="">
+                                                        
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Tư Duy Chiến Lược - Lý Thuyết Trò Chơi Thực Hành</li>
+                                                            <div class="giamgia">
+                                                                <li>133.400 <sup>đ</sup></li>
+                                                                <li><p>-20%</p></li>
+                                                            </div>
+                                                            <li><del>186.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                       
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-kt">
+                                                        <img src="image/kt3.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Chính Sách Tiền Tệ Thế Kỷ 21</li>
+                                                            <div class="giamgia">
+                                                                <li>211.250 <sup>đ</sup></li>
+                                                                <li><p>-35%</p></li>
+                                                            </div>
+                                                            <li><del>325.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-kt">
+                                                        <img src="image/kt4.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Làm Giàu Qua Chứng Khoán</li>
+                                                            <div class="giamgia">
+                                                                <li>115.500<sup>đ</sup></li>
+                                                                <li><p>-30%</p></li>
+                                                            </div>
+                                                            <li><del>165.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-kt">
+                                                        <img src="image/kt5.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Lời Thú Tội Của Một Sát Thủ Kinh Tế - Bìa Cứng (Tái Bản 2023)</li>
+                                                            <div class="giamgia">
+                                                                <li>159.250<sup>đ</sup></li>
+                                                                <li><p>-35%</p></li>
+                                                            </div>
+                                                            <li><del>245.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                </div>
+
+                                            </div>
+
+                                            <div class="slider-product-one-content-items-kt">
+                                                <div class="slider-product-one-content-item-kt">
+                                                    <img src="image/kt6.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Nghĩ Giàu & Làm Giàu (Tái Bản 2020)</li>
+                                                        <div class="giamgia">
+                                                            <li>83.600 <sup>đ</sup></li>
+                                                            <li><p>-30%</p></li>
+                                                        </div>
+                                                        <li><del>110.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                    
+                                                </div>
+                        
+                                                <div class="slider-product-one-content-item-kt">
+                                                    <img src="image/kt7.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Economix - Các Nền Kinh Tế Vận Hành Thế Nào Và Tại Sao?
+                        
+                                                        </li>
+                                                        <div class="giamgia">
+                                                            <li>118.560 <sup>đ</sup></li>
+                                                            <li><p>-22%</p></li>
+                                                        </div>
+                                                        <li><del>152.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                   
+                                                </div>
+                        
+                                                <div class="slider-product-one-content-item-kt">
+                                                    <img src="image/kt8.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Làm Chủ Business Analytics
+                                                        </li>
+                                                        <div class="giamgia">
+                                                            <li>196.370<sup>đ</sup></li>
+                                                            <li><p>-27%</p></li>
+                                                        </div>
+                                                        <li><del>269.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                    
+                                                </div>
+                        
+                                                <div class="slider-product-one-content-item-kt">
+                                                    <img src="image/kt9.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Bí Mật Tư Duy Triệu Phú (Tái Bản 2021)</li>
+                                                        <div class="giamgia">
+                                                            <li>82.080 <sup>đ</sup></li>
+                                                            <li><p>-24%</p></li>
+                                                        </div>
+                                                        <li><del>108.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                    
+                                                </div>
+                        
+                                                <div class="slider-product-one-content-item-kt">
+                                                    <img src="image/kt10.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>MBA Bằng Hình</li>
+                                                        <div class="giamgia">
+                                                            <li>147.420 <sup>đ</sup></li>
+                                                            <li><p>-22%</p></li>
+                                                        </div>
+                                                        <li><del>189.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </section>
+                    </section>
+                  <!--  -------------------------------Sách văn học------------------------------------>
+                    <div class="product-gallery-one-content-title-vh">
+                        <h2 id="vh">Sách văn học</h2>
+                    </div>
+                    <div class="slider-content-right-top-btn-vh">
+                        <i class="fas fa-angle-left fa-angle-left-vh"></i>
+                        <i class="fas fa-angle-right fa-angle-right-vh"></i>
+                    </div>  
+                    <section>
+                        <section class="slider-product-one">
+                            <div class="container">
+                                <div class="slider-product-one-content-vh">
+                                    <div class="slider-product-one-content-container-vh">
+                                        <div class="slider-product-one-content-items-content-vh">
+                                            <div class="slider-product-one-content-items-vh">
+                                                <div class="product-gallery-one-content-product">
+        
+                                
+                                                    <div class="slider-product-one-content-item-vh">
+                                                        <img src="image/vh1.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Tủ Sách Văn Học Cổ Điển Rút Gọn - Người Cá</li>
+                                                            <div class="giamgia">
+                                                                <li>37.800  <sup>đ</sup></li>
+                                                                <li><p>-10%</p></li>
+                                                            </div>
+                                                            <li><del>42.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-vh">
+                                                        <img src="image/vh2.jpg" alt="">
+                                                        
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Tủ Sách Văn Học Trong Nhà Trường - Thơ Quang Dũng</li>
+                                                            <div class="giamgia">
+                                                                <li>40.400 <sup>đ</sup></li>
+                                                                <li><p>-20%</p></li>
+                                                            </div>
+                                                            <li><del>45.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                       
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-vh">
+                                                        <img src="image/vh3.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Tủ Sách Văn Học Trong Nhà Trường</li>
+                                                            <div class="giamgia">
+                                                                <li>40.500 <sup>đ</sup></li>
+                                                                <li><p>-10%</p></li>
+                                                            </div>
+                                                            <li><del>45.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-vh">
+                                                        <img src="image/vh4.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Bộ Sách Văn Học Lãng Mạn: Kí Họa Venice(Bộ 2 Cuốn)</li>
+                                                            <div class="giamgia">
+                                                                <li>230.000<sup>đ</sup></li>
+                                                                <li><p>-50%</p></li>
+                                                            </div>
+                                                            <li><del>460.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-vh">
+                                                        <img src="image/vh5.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Combo Sách Văn Học Thiếu Nhi (Bộ 4 Cuốn)</li>
+                                                            <div class="giamgia">
+                                                                <li>307.800<sup>đ</sup></li>
+                                                                <li><p>-14%</p></li>
+                                                            </div>
+                                                            <li><del>360.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                </div>
+
+                                            </div>
+
+                                            <div class="slider-product-one-content-items-vh">
+                                                <div class="slider-product-one-content-item-vh">
+                                                    <img src="image/vh6.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Hồn Trương Ba Da Hàng Thịt - Tôi Và Chúng Ta</li>
+                                                        <div class="giamgia">
+                                                            <li>54.00 <sup>đ</sup></li>
+                                                            <li><p>-10%</p></li>
+                                                        </div>
+                                                        <li><del>60.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                    
+                                                </div>
+                        
+                                                <div class="slider-product-one-content-item-vh">
+                                                    <img src="image/vh7.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Sách Văn Hóa Đọc Và Việc Tự Học</li>
+                                                        <div class="giamgia">
+                                                            <li>72.000 <sup>đ</sup></li>
+                                                            <li><p>-10%</p></li>
+                                                        </div>
+                                                        <li><del>80.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                   
+                                                </div>
+                        
+                                                <div class="slider-product-one-content-item-vh">
+                                                    <img src="image/vh8.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Tủ Sách Triết Học Phương Đông</li>
+                                                        <div class="giamgia">
+                                                            <li>207.000<sup>đ</sup></li>
+                                                            <li><p>-10%</p></li>
+                                                        </div>
+                                                        <li><del>230.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                    
+                                                </div>
+                        
+                                                <div class="slider-product-one-content-item-vh">
+                                                    <img src="image/vh9.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Sau Những Ngày Mưa - Văn Học Tuổi 20</li>
+                                                        <div class="giamgia">
+                                                            <li>22.000 <sup>đ</sup></li>
+                                                            <li><p>-60%</p></li>
+                                                        </div>
+                                                        <li><del>55.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                    
+                                                </div>
+                        
+                                                <div class="slider-product-one-content-item-vh">
+                                                    <img src="image/vh10.jpg" alt="">
+                                                    <div class="product-gallery-one-content-product-item-text">
+                                                        <li>Những Tâm Hồn Cao Thượng (Bộ 5 Cuốn) </li>
+                                                        <div class="giamgia">
+                                                            <li>407.160 <sup>đ</sup></li>
+                                                            <li><p>-13%</p></li>
+                                                        </div>
+                                                        <li><del>468.000</del> <sup>đ</sup></li>
+                                                    </div>
+                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </section>
+                    </section>
+                    <!---------------------------------Sách phát triển bản thân----------------------------- -->
+                    <div class="product-gallery-one-content">
+                        <div class="product-gallery-one-content-title-pt">
+                            <h2 id="pt">Sách phát triển bản thân</h2>
+                        </div>
+                        <div class="slider-content-right-top-btn-pt">
+                            <i class="fas fa-angle-left fa-angle-left-pt"></i>
+                            <i class="fas fa-angle-right fa-angle-right-pt"></i>
+                        </div>
+    
+    
+                        <section>
+                            <section class="slider-product-one">
+                                <div class="container">
+                                    <div class="slider-product-one-content-pt">
+                                        <div class="slider-product-one-content-container-pt">
+                                            <div class="slider-product-one-content-items-content-pt">
+                                                <div class="slider-product-one-content-items-pt">
+                                                    <div class="product-gallery-one-content-product">
+            
+                                    
+                                                        <div class="slider-product-one-content-item-pt">
+                                                            <img src="image/pt1.jpg" alt="">
+                                                            <div class="product-gallery-one-content-product-item-text">
+                                                                <li>Kỹ Năng Phát Triển Bản Thân</li>
+                                                                <div class="giamgia">
+                                                                    <li>72.270  <sup>đ</sup></li>
+                                                                    <li><p>-15%</p></li>
+                                                                </div>
+                                                                <li><del>99.000 </del> <sup>đ</sup></li>
+                                                            </div>
+                                                            
+                                                        </div>
+                                
+                                                        <div class="slider-product-one-content-item-pt">
+                                                            <img src="image/pt2.jpg" alt="">
+                                                            
+                                                            <div class="product-gallery-one-content-product-item-text">
+                                                                <li>Nghệ Thuật Phát Triển Bản Thân</li>
+                                                                <div class="giamgia">
+                                                                    <li>86.870 <sup>đ</sup></li>
+                                                                    <li><p>-27%</p></li>
+                                                                </div>
+                                                                <li><del>119.000 </del> <sup>đ</sup></li>
+                                                            </div>
+                                                           
+                                                        </div>
+                                
+                                                        <div class="slider-product-one-content-item-pt">
+                                                            <img src="image/pt3.jpg" alt="">
+                                                            <div class="product-gallery-one-content-product-item-text">
+                                                                <li>Kỹ Năng Phát Triển Bản Thân Trong Công Việc</li>
+                                                                <div class="giamgia">
+                                                                    <li>109.850 <sup>đ</sup></li>
+                                                                    <li><p>-35%</p></li>
+                                                                </div>
+                                                                <li><del>169.000</del> <sup>đ</sup></li>
+                                                            </div>
+                                                            
+                                                        </div>
+                                
+                                                        <div class="slider-product-one-content-item-pt">
+                                                            <img src="image/pt4.jpg" alt="">
+                                                            <div class="product-gallery-one-content-product-item-text">
+                                                                <li>15 Nguyên Tắc Vàng Về Phát Triển Bản Thân</li>
+                                                                <div class="giamgia">
+                                                                    <li>130.670 <sup>đ</sup></li>
+                                                                    <li><p>-27%</p></li>
+                                                                </div>
+                                                                <li><del>179.000</del> <sup>đ</sup></li>
+                                                            </div>
+                                                            
+                                                        </div>
+                                
+                                                        <div class="slider-product-one-content-item-pt">
+                                                            <img src="image/pt5.jpg" alt="">
+                                                            <div class="product-gallery-one-content-product-item-text">
+                                                                <li>Hoàn Thiện Trước Khi Hoàn Mỹ</li>
+                                                                <div class="giamgia">
+                                                                    <li>87.600<sup>đ</sup></li>
+                                                                    <li><p>-27%</p></li>
+                                                                </div>
+                                                                <li><del>120.000 </del> <sup>đ</sup></li>
+                                                            </div>
+                                                            
+                                                        </div>
+                                
+                                                    </div>
+    
+                                                </div>
+    
+                                                <div class="slider-product-one-content-items-pt">
+                                                    <div class="slider-product-one-content-item-pt">
+                                                        <img src="image/pt6.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>10 Chìa Khóa Để Bản Thân Phát Triển: Điều Giúp Bạn Hạnh Phúc</li>
+                                                            <div class="giamgia">
+                                                                <li>87.600 <sup>đ</sup></li>
+                                                                <li><p>-22%</p></li>
+                                                            </div>
+                                                            <li><del>112.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-pt">
+                                                        <img src="image/pt7.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Kỹ Năng Sống Giúp Trẻ Phát Triển</li>
+                                                            <div class="giamgia">
+                                                                <li>62.560 <sup>đ</sup></li>
+                                                                <li><p>-32%</p></li>
+                                                            </div>
+                                                            <li><del>92.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                       
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-pt">
+                                                        <img src="image/pt8.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>You're Invited</li>
+                                                            <div class="giamgia">
+                                                                <li>146.640<sup>đ</sup></li>
+                                                                <li><p>-22%</p></li>
+                                                            </div>
+                                                            <li><del>188.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-pt">
+                                                        <img src="image/pt9.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>33 Câu Chuyện Với Các Bà Mẹ-Cùng Con Phát Triển Bản Thân</li>
+                                                            <div class="giamgia">
+                                                                <li>76.650 <sup>đ</sup></li>
+                                                                <li><p>-27%</p></li>
+                                                            </div>
+                                                            <li><del>105.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                            
+                                                    <div class="slider-product-one-content-item-pt">
+                                                        <img src="image/pt10.jpg" alt="">
+                                                        <div class="product-gallery-one-content-product-item-text">
+                                                            <li>Rèn Luyện Kỹ Năng Phát Triển Bản Thân</li>
+                                                            <div class="giamgia">
+                                                                <li>94.170 <sup>đ</sup></li>
+                                                                <li><p>-27%</p></li>
+                                                            </div>
+                                                            <li><del>129.000</del> <sup>đ</sup></li>
+                                                        </div>
+                                                        
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </section>
+                        </section>
+
+
+                </div>
+                
+            </div>
+        </section>
+       
+           
+<!-- ----------------------footer-------------------------- -->
+<footer>
+    <div class="container">
+        <div class="row-grid">
+            <div class="footer-item">
+                <p>DỊCH VỤ</p>
+                <p>Điều khoản sử dụng</p>
+                <p>Chính sách bảo mật thông tin cá nhân</p>
+                <p>Chính sách bảo mật thanh toán</p>
+                <p>Hệ thống trung tâm sách</p>
+            </div>
+            <div class="footer-item">
+                <p>HỖ TRỢ</p>
+                <p>Chính sách đổi trả hoàn tiền</p>
+                <p>Chính sách bảo hành - bồi hoàn</p>
+                <p>Chính sách vận chuyển</p>
+                <p>Phương thức thanh toán và xuất hóa đơn</p>
+            </div>
+            <div class="footer-item">
+                <p>TÀI KHOẢN CỦA TÔI</p>
+                <P>Đăng nhập/Tạo mới tài khoản</P>
+                <p>Thay đổi địa chỉ khách hàng</p>
+                <p>Chi tiết tài khoản</p>
+                <p>Lịch sử mua hàng</p>
+            </div>
+            <div class="footer-item">
+                <p>LIÊN HỆ</p>
+                <p><i class="fas fa-map-marker-alt"></i> 450 Trần Đại Nghĩa, Ngũ Hành Sơn, Đà Nẵng</p>
+                <p><i class="fas fa-envelope"></i> cskh@trithuc.com</p>
+                <p><i class="fas fa-phone-alt"></i> 19001009</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>

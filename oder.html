@@ -1,0 +1,172 @@
+<DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="UTF8">
+            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="style.css">
+            <title>Nhà sách online</title>
+        </head>
+        <body>         
+            <div class="dangnhap">
+                <div class="dangnhap-thongtin">
+                    <p>ĐỊA CHỈ GIAO HÀNG</p>
+                </div>
+                <div class="thongtindangnhap">
+                    <div class="ten-dang-nhap1">
+                        <p>Họ và tên người nhận</p>
+                        <input type="text">
+                    </div>
+                </div>
+
+                <div class="thongtindangnhap">
+                    <div class="ten-dang-nhap">
+                        <p>Số điện thoại</p>
+                        <input type="text">
+                    </div>
+                </div>
+
+                <div class="thongtindangnhap">
+                    <div class="ten-dang-nhap-canhan">
+                        <p>Quốc gia</p>
+                        <select name="Tinh" id="">
+                            <option value="VN">Việt Nam</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="thongtindangnhap">
+                    <div class="ten-dang-nhap-canhan">
+                        <p>Tỉnh/Thành phố</p>
+                        <select name="Tinh" id="">
+                            <option value="DN">Đà Nẵng</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="thongtindangnhap">
+                    <div class="ten-dang-nhap-canhan">
+                        <p>Quận/Huyện</p>
+                        <select name="Tinh" id="">
+                            <option value="">Chọn quận/huyện</option>
+                            <option value="NHS">Ngũ Hành Sơn</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="thongtindangnhap6">
+                    <div class="ten-dang-nhap-canhan">
+                        <p>Phường/Xã</p>
+                        <select name="Tinh" id="">
+                            <option value="">Chọn phường/xã</option>
+                            <option value="HH">Hòa Hải</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="dangnhap-thongtin">
+                    <p>PHƯƠNG THỨC VẬN CHUYỂN</p>
+                </div>
+                <div class="vanchuyen">
+                    <div class="input-radio" >
+                        <input type="radio" name="giaohang" id="ghtc">
+                        <label for="ghtc">Giao hàng tiêu chuẩn: 31.000 đ</label>
+                        <p style="color: #6d6d6d;">Nhận hàng 3 - 5 ngày sau khi đặt hàng</p>
+                    </div>
+                    <div class="input-radio" >
+                        <input type="radio" name="giaohang" id="ghn">
+                        <label for="ghn">Giao hàng nhanh: 42.000 đ</label>
+                        <p style="color: #6d6d6d;">Nhận hàng 2-3 ngày sau khi đặt hàng</p>
+                    </div>
+                    <div class="input-radio" >
+                        <input type="radio" name="giaohang" id="ht">
+                        <label for="ht">Hỏa tốc: 81.000 đ</label>
+                        <p style="color: #6d6d6d;">Nhận hàng sau 8 tiếng ngay sau khi đặt hàng</p>
+                    </div>
+                    
+                </div>
+                <div class="dangnhap-thongtin">
+                    <p>PHƯƠNG THỨC THANH TOÁN</p>
+                </div>
+                <div class="thanhtoan">
+                    <div class="input-radio" >
+                        <input type="radio" name="thanhtoan" id="zalo">
+                        <img src="/image/zalopay.png" alt="" width="25px">
+                        <label for="zalo">Ví ZaloPay</label>
+                    </div>
+                    <div class="input-radio" >
+                        <input type="radio" name="thanhtoan" id="vn">
+                        <img src="/image/vnpay.png" alt="" width="25px">
+                        <label for="vn">Ví VNPay</label>
+                    </div>
+                    <div class="input-radio" >
+                        <input type="radio" name="thanhtoan" id="momo">
+                        <img src="/image/momo.png" alt="" width="25px">
+                        <label for="momo">Ví Momo</label>
+                    </div>
+                    <div class="input-radio" >
+                        <input type="radio" name="thanhtoan" id="atm">
+                        <img src="/image/atm.jpeg" alt="" width="25px">
+                        <label for="atm">ATM /Internet Banking</label>
+                    </div>
+                    <div class="input-radio" >
+                        <input type="radio" name="thanhtoan" id="tien">
+                        <img src="/image/tienmat.png" alt="" width="25px">
+                        <label for="tien">Thanh toán khi nhận hàng</label>
+                    </div>
+                    
+                </div>
+                <!-- <div class="dangnhap-thongtin">
+                    <p>CHỌN MÃ KHUYẾN MÃI</p>
+                    <li>></li>
+                </div> -->
+                <div class="dangnhap-thongtin">
+                    <p>KIỂM TRA LẠI ĐƠN HÀNG</p>
+                </div>
+                <div class="kiemtralai">
+                    <img src="image/kt4.jpg" alt="" width="200px">
+                    <div class="thongtinsanpham">
+                        <p>Làm Giàu Qua Chứng Khoán</p>
+                        <p>112.000 đ</p>
+                        <p>Số lượng: 1</p>
+                    </div>
+                </div>
+                <div class="tongthanhtien">
+                    <div class="thanhtien">
+                        <li>Thành tiền</li>
+                        <li>112.000 đ</li>
+                    </div>
+                    <div class="phivanchuyen">
+                        <li>Phí vận chuyển</li>
+                        <li>31.500 đ</li>
+                    </div>
+                </div>
+                <div class="tongsotien">
+                    <div class="tongsotien-thanhtien">
+                        <li>Thành tiền</li>
+                        <li>112.000 đ</li>
+                    </div>
+                    <div class="tongsotien-phivanchuyen">
+                        <li>Phí vận chuyển</li>
+                        <li>31.500 đ</li>
+                    </div>
+                    <div class="tongsotien-all">
+                        <li>Tổng Số Tiền</li>
+                        <li>143.500 đ</li>
+                    </div>
+                    
+                    
+                </div>
+                <hr width="100%" color="#ddd">
+                <div class="xacnhan">
+                    <div class="dieukhoan">
+                        <input type="checkbox"> 
+                        <p>Bằng việc tiến hành Mua Hàng, Bạn đã đồng ý với 
+                            <font  style="color: #2489F4; cursor: pointer;"> Điều Khoản và Điều Kiện của TriThuc.com</font></p>
+                    </div>
+                    <div class="button-thanhtoan">
+                        <button>XÁC NHẬN THANH TOÁN</button>
+                    </div>
+              
+            </div>
+        </body>
+    </html>
